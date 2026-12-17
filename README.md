@@ -1,9 +1,9 @@
-# 🚀 Channel Name / Project Title
+<h1>🚀 Channel Name / Project Title</h1>
 
-[![YouTube Channel](https://shields.io)](YOUR_YOUTUBE_CHANNEL_URL)
-[![Documentation Site](https://shields.io)](YOUR_GITHUB_PAGES_URL)
+<p><a href="https://shields.io">YouTube Channel</a> [YOUR_YOUTUBE_CHANNEL_URL]</p>
+<p><a href="https://shields.io">Documentation Site</a> [YOUR_GITHUB_PAGES_URL</p>
 
-Welcome to the official resource repository for **[Your Channel Name]**. This repository serves as an open-source, text-based companion for our video guides, deep-dives, and tutorials.
+<p>Welcome to the official resource repository for **[Your Channel Name]**. This repository serves as an open-source, text-based companion for our video guides, deep-dives, and tutorials.</p>
 
 ---
 
